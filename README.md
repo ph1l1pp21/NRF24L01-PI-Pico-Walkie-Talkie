@@ -46,3 +46,5 @@ To reduce the length of the case, the NRF24L01 pcb is directly above the Pi Pico
 to be carefull to protect both pcs from touching each other with metal parts, but a bit of isolating tape should be enough.
 
 The PCBs are all hold in place by tight tolerances and a bit of hot glue. In a more sophisticated version, screws could be used to hold everything together.
+
+As the fit of both halves is not tight enough, a rubber band is used to secure them together (as seen in the picture at the top).
