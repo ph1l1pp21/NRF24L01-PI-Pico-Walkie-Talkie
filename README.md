@@ -13,11 +13,14 @@ es the ones with a breadboard antenna.
 
 ## Parts
 + Raspberry Pi Pico W
-+ NRF24L01+LNA+PA with Antenna
++ NRF24L01+LNA+PA with Antenna and additional 220uF Capacitor
 + 2W Speaker
 + MAX98357A I2S Amplifier
-+ MAX4466 Microphone Module
-+ 6xAAA Battery Holder
++ MAX4466 Microphone Module with 220uF Capacitor and 1kOhm Resistor
++ Tripple AAA Battery Holder
++ 3 Push Buttons
++ 1 1206 SMD LED (with presolderd wires)
++ Wires and Resistores
 
 ## NRF24L01+LNA+PA
 It is absolutely important to use ~220uF Capacitors on the V+ and GND Pin, especially on the LNA+PA Modules and with higher power output!
