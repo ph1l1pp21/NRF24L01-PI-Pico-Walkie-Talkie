@@ -5,3 +5,29 @@
 This Project is about creating a NRF24L01 based Walkie Talkie with the Raspberry Pi Pico
 
 It relied heavily on the work by 101Things (https://github.com/dawsonjon/101Things/tree/master/23_walkie_talkie)
+
+I always loved radios and radio communication, which led to searching for easy, arduino based solutions. As i had a few Raspberry Pi Pico W's laying around, and some experience with them inside the Arduino IDE as well,
+i chose them as Base Microcontroller. Unlike in the mentioned Project by 101Things, who used the WiFi Modules of the Pi Pico W, i wanted something without the need for pairing. I want to be able to theoretically communicate with
+an endless number of devices, like normal walkie talkies or a radio station, so i thought pairing will get in the way of that. As i thought about using NRF24L01 in the past, i already had some modules with LNA+PA and the external antenna as well
+es the ones with a breadboard antenna.
+
+## Parts
++ Raspberry Pi Pico W
++ NRF24L01+LNA+PA with Antenna
++ 2W Speaker
++ MAX98357A I2S Amplifier
++ MAX4466 Microphone Module
++ 6xAAA Battery Holder
+
+## NRF24L01+LNA+PA
+It is absolutely important to use ~220uF Capacitors on the V+ and GND Pin, especially on the LNA+PA Modules and with higher power output!
+I struggled for a long time and was not able to get reliable Data transmission, but the capacitors did the trick. I also added shielding
+with aluminium foil to one of the modules (dont forget to protect it with isolation tape first!), but noticed no difference.
+
+## Range Test
+Not done yet
+
+## Battery Consumption
+Not tested yet.
+I thought about changing the 3 AAA Batterys to one 14500 LiIon Cell, but focused on getting a V1 of this project done first.
+Maybe i will test it in the future as V2.
