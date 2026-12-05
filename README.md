@@ -17,7 +17,7 @@ es the ones with a breadboard antenna.
 + 2W Speaker
 + MAX98357A I2S Amplifier
 + MAX4466 Microphone Module with 220uF Capacitor and 1kOhm Resistor
-+ Tripple AAA Battery Holder
++ Tripple AA Battery Holder
 + 3 Push Buttons
 + 1 1206 SMD LED (with presolderd wires)
 + Wires and Resistores
@@ -32,5 +32,17 @@ Not done yet
 
 ## Battery Consumption
 Not tested yet.
-I thought about changing the 3 AAA Batterys to one 14500 LiIon Cell, but focused on getting a V1 of this project done first.
+I thought about changing the 3 AA Batterys to one 14500 LiIon Cell, but focused on getting a V1 of this project done first.
 Maybe i will test it in the future as V2.
+
+## Picture of the inner workings
+
+<img width="400" height="828" alt="image" src="https://github.com/user-attachments/assets/5c888862-80f4-4d80-80cb-8977eb26df5e" />
+
+I think it's easily recognizable why i thought about changing the battery. As seen, the battery compartment uses a bit more than 50% of the whole casing.
+It could be reduced by using AAA batterys or integrating the batterys directly into the case, but i wanted to use the switch provided by the battery case.
+
+To reduce the length of the case, the NRF24L01 pcb is directly above the Pi Pico W. Unfortunately, this makes assembly and dissambly more complicated. You have
+to be carefull to protect both pcs from touching each other with metal parts, but a bit of isolating tape should be enough.
+
+The PCBs are all hold in place by tight tolerances and a bit of hot glue. In a more sophisticated version, screws could be used to hold everything together.
