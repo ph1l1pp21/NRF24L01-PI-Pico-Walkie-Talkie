@@ -1,4 +1,3 @@
-//works with tx_pico_walkietalkie V4
 
 #include <SPI.h>
 #include "RF24.h"
